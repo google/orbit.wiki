@@ -2,9 +2,9 @@
 Currently, Orbit implicitly assumes that the target process runs in the root namespace. There is no notion of pid namespaces in the code. This leads to mix ups and duplications of threads when handling tid’s from different namespaces. 
 To fix this all the variables in the code that hold tid’s from a nested namespace should be mapped to the corresponding tid's in the root namespace such that they can be uniquely identified.
 
-Note that the solution described in this document is not yet implemented in Orbit - see "Current State" below.
+Note that the solution described in this document is not yet implemented in Orbit - see [here](https://github.com/google/orbit/wiki/Make-Orbit-aware-of-pid-namespaces#current-state).
 
-Considering the non trivial performance impact (see "Remaining problems") of this solution, the alternative described under "Deploy OrbitService inside the target process container" might still be worth considering.
+Considering the non trivial performance impact (see [here](https://github.com/google/orbit/wiki/Make-Orbit-aware-of-pid-namespaces#remaining-problems)) of this solution, the alternative described [here](https://github.com/google/orbit/wiki/Make-Orbit-aware-of-pid-namespaces#deploy-orbitservice-inside-the-target-process-container) might still be worth considering.
 
 # Requirements
 * Events that need to have their pid/tid fields mapped 
