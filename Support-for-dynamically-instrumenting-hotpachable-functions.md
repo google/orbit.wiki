@@ -55,11 +55,11 @@ UninstrumentFunctions works fine since it just restores the first 20 bytes of th
 
 # Current state
 
-https://github.com/google/orbit/pull/4497 implements the things described in "Figure out whether or not a function is hotpatchable" for linux binaries produced by clang or gcc. 
+https://github.com/google/orbit/pull/4497 implements the things described [here](https://github.com/google/orbit/wiki/Support-for-dynamically-instrumenting-hotpachable-functions#figure-out-whether-or-not-a-function-is-hotpatchable) for Linux binaries produced by clang or gcc. 
 
-The test for the correct parameter setting as described in "Size of padding and nop’s" is missing.
+The test for the correct parameter setting as described [here](https://github.com/google/orbit/wiki/Support-for-dynamically-instrumenting-hotpachable-functions#size-of-padding-and-nops) is missing.
 
-The information whether a function is hotpatchable is not yet used in dynamic instrumentation (as outlined in "Handling instrumentation for hotpatchable functions").
+The information whether a function is hotpatchable is not yet used in dynamic instrumentation (as outlined in [here](https://github.com/google/orbit/wiki/Support-for-dynamically-instrumenting-hotpachable-functions#handling-instrumentation-for-hotpatchable-functions)).
 
 # Appendix
 
